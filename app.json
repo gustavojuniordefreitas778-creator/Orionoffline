@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Orion Offline",
+    "slug": "orion-offline",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.gustavojft.orionoffline",
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.INTERNET"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Permitir que o Orion ouça seus comandos de voz.",
+          "speechRecognitionPermission": "Permitir o reconhecimento de fala offline no Orion."
+        }
+      ],
+      "expo-document-picker"
+    ]
+  }
+}
